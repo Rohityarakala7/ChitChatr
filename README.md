@@ -1,20 +1,26 @@
-# Realtime Chat Application
+💬 Realtime Chat Application
 
-### [Live Site](https://realtime-chat-application.netlify.com)
+A realtime chat platform built with React, Node.js, Express, and Socket.IO.
+This project allows multiple users to join chat rooms, send/receive messages instantly, and see who else is online in real time.
 
-### [🌟 Become a top 1% Next.js developer in only one course](https://jsmastery.pro/next15)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+🚀 Features
 
-![Chat Application](https://i.ytimg.com/vi/ZwFA3YMfkoc/maxresdefault.jpg)
+Join chat rooms with a username and room name
 
-## Introduction
-This is a code repository for the corresponding video tutorial. 
+Realtime messaging powered by WebSockets
 
-In this video, we will create a full Realtime Chat Application. We're going to use  React on the front end, with NodeJS + Socket.io web socket library on the back end. 
+Dynamic list of active users in a room
 
-By the end of this video, you will have a strong understanding of how to send and receive messages using web sockets and Socket.io to make any real-time application.
+Messages styled differently for sender vs receiver
 
-## Launch your development career with project-based coaching - https://www.jsmastery.pro
+Emoji support in chat messages
 
-Setup:
-- run ```npm i && npm start``` for both client and server side to start the development server
+Responsive and user-friendly interface
+
+🛠️ Tech Stack
+
+Frontend: React, React Router, React Hooks, React Emoji, React Scroll-to-Bottom
+
+Backend: Node.js, Express, Socket.IO
+
+Other: Custom user management (add/remove users, prevent duplicates)
